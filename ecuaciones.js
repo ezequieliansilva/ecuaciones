@@ -20,7 +20,7 @@ var intentos = 3;
                 document.getElementById("div"+ecua).style.backgroundColor= "green";
                 document.getElementById("false"+ecua).innerHTML = "Correcto!";
             }
-            else if (valor == 25 || valor == 43 || valor == 35 || valor == 67 )
+            else if (valor == 25 || valor == 40 || valor == 35 || valor == 67 )
             {
                 window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1"
             }
